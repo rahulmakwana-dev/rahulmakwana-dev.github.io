@@ -1,6 +1,6 @@
 # Rahul Makwana — Portfolio
 
-My personal portfolio website, live at **https://workrahulmakwana-rgb.github.io**
+My personal portfolio website, live at **https://workrahulmakwana-rgb.github.io/rahulmakwana/**
 
 Built with plain HTML, CSS and JavaScript — no framework, no build step. Fast on purpose.
 
