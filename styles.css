@@ -83,9 +83,9 @@ main{max-width:1000px;margin:0 auto;padding:0 24px}
 
 /* Experience */
 .timeline{display:flex;flex-direction:column;gap:8px}
-.job{display:grid;grid-template-columns:150px 1fr;gap:22px;padding:20px 0;border-bottom:1px solid #16283f}
+.job{display:grid;grid-template-columns:200px 1fr;gap:22px;padding:20px 0;border-bottom:1px solid #16283f}
 .job:last-child{border-bottom:none}
-.job-when{font-family:var(--mono);font-size:13.5px;color:var(--accent);padding-top:5px}
+.job-when{font-family:var(--mono);font-size:13px;color:var(--accent);padding-top:5px;white-space:nowrap}
 .job h4{color:var(--white);font-size:18px;margin-bottom:6px}
 .job p{color:var(--text-dim);font-size:15.5px;max-width:640px}
 
