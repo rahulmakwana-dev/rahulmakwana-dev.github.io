@@ -4,339 +4,234 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Rahul Makwana — Full Stack Developer</title>
-<meta name="description" content="Rahul Makwana is a full stack MERN developer with 4+ years of experience, building Setuve: a live multi-tenant restaurant platform with QR ordering, KOT, GST billing and offline-first POS." />
-<link rel="canonical" href="https://rahulmakwana-dev.github.io/" />
-<meta name="theme-color" content="#11153a" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://rahulmakwana-dev.github.io/" />
-<meta property="og:title" content="Rahul Makwana — Full Stack Developer" />
-<meta property="og:description" content="Full stack MERN developer building Setuve, a live restaurant platform with QR ordering, KOT, GST billing and offline-first POS." />
-<meta property="og:image" content="https://rahulmakwana-dev.github.io/assets/share.jpg" />
-<meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2311153a'/><path d='M22 0h56v78l-9.3-9-9.3 9-9.400-9-9.3 9-9.400-9-9.3 9z' fill='%23ffe071'/><text x='50' y='54' font-size='42' text-anchor='middle' fill='%2311153a' font-family='Arial,sans-serif' font-weight='bold'>R</text></svg>" />
-<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<meta name="description" content="Rahul Makwana is a full stack developer (MERN) with 4 years of experience, building Setuve — a QR ordering platform for restaurants, cafés, hotels and more in India." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a192f'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%2364ffda' font-family='monospace' font-weight='bold'>R</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles.css" />
-<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="top">
-  <div class="wrap nav-row">
-    <a class="logo" href="#top">Rahul Makwana</a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-    <nav class="nav-links" id="menu" aria-label="Main">
-      <a href="#setuve">Setuve</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Rahul Makwana home">RM<span>.</span></a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#about"><span>01.</span> About</a>
+    <a href="#projects"><span>02.</span> Projects</a>
+    <a href="#experience"><span>03.</span> Experience</a>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
 </header>
 
-<main id="main">
+<div class="side side-left" aria-hidden="true">
+  <a href="https://github.com/rahulmakwana-dev" target="_blank" rel="noreferrer">GitHub</a>
+  <a href="https://x.com/_rahulmak_" target="_blank" rel="noreferrer">X</a>
+  <a href="mailto:mailtorahul.makwana@gmail.com">Email</a>
+  <span class="side-line"></span>
+</div>
+<div class="side side-right" aria-hidden="true">
+  <a href="mailto:mailtorahul.makwana@gmail.com">mailtorahul.makwana@gmail.com</a>
+  <span class="side-line"></span>
+</div>
+
+<main id="top">
 
   <!-- HERO -->
   <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <h1>Rahul Makwana builds web products for real businesses.</h1>
-        <p class="lead">
-          I'm a full stack developer with <strong>4+ years of MERN experience</strong> across 3 companies.
-          Right now I'm building <strong>Setuve</strong>, a QR ordering platform that takes an order from the
-          table, or the hotel room, straight to the kitchen.
-        </p>
-        <div class="actions">
-          <a class="btn btn-main" href="#setuve">See Setuve</a>
-          <a class="btn btn-line" href="#contact">Get in touch</a>
-        </div>
-      </div>
-
-      <!-- One order, three copies. Decorative sample, described by the caption. -->
-      <figure class="orders">
-        <div class="rail-set" aria-hidden="true">
-          <div class="hang"><div class="ticket guest">
-            <p class="t-who">Guest's phone</p>
-            <p class="t-table">Table 4</p>
-            <ul>
-              <li><span>Masala Dosa</span><b>1</b></li>
-              <li><span>Gujarati Thali</span><b>2</b></li>
-              <li><span>Chaas</span><b>2</b></li>
-            </ul>
-            <p class="t-foot">Order placed</p>
-          </div></div>
-          <div class="hang"><div class="ticket kitchen">
-            <p class="t-who">Kitchen KOT</p>
-            <p class="t-table">Table 4</p>
-            <ul class="big">
-              <li><b>1</b><span>Masala Dosa</span></li>
-              <li><b>2</b><span>Gujarati Thali</span></li>
-              <li><b>2</b><span>Chaas</span></li>
-            </ul>
-            <p class="t-foot">Start cooking</p>
-          </div></div>
-          <div class="hang"><div class="ticket counter">
-            <p class="t-who">Counter bill</p>
-            <p class="t-table">Table 4</p>
-            <ul>
-              <li><span>Food</span><b>700.00</b></li>
-              <li><span>CGST 2.5%</span><b>17.50</b></li>
-              <li><span>SGST 2.5%</span><b>17.50</b></li>
-            </ul>
-            <p class="t-total"><span>Total</span><b>₹735</b></p>
-          </div></div>
-        </div>
-        <figcaption>One order moving through Setuve, from guest to kitchen<span class="cap-counter"> to counter</span>. Sample data.</figcaption>
-      </figure>
+    <p class="hero-kicker reveal">Hi, my name is</p>
+    <h1 class="reveal">Rahul Makwana.</h1>
+    <h2 class="reveal">I build web products for real businesses.</h2>
+    <p class="hero-text reveal">
+      I'm a full stack developer with <strong>4 years of MERN experience</strong> across 3 companies.
+      Right now I'm building <strong>Setuve</strong> — a QR ordering platform that helps restaurants, cafés, hotels &amp; other hospitality
+      businesses take orders faster, with fewer mistakes, straight from the table — or the room — to the kitchen.
+    </p>
+    <div class="hero-actions reveal">
+      <a class="btn" href="#projects">See my work</a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
     </div>
-  </section>
-
-  <!-- SETUVE -->
-  <section id="setuve" class="setuve">
-    <div class="wrap">
-      <div class="setuve-head">
-        <h2>Setuve</h2>
-        <div class="setuve-intro">
-          <p class="big-text">
-            QR ordering for restaurants, cafés, hotels and more. My own startup, live in production.
-          </p>
-          <p>
-            A customer scans the QR on their table, or a hotel guest scans it in their room, then browses the
-            menu and orders. There's no app to download and no waiting for a waiter for every small thing. The
-            order appears in the kitchen instantly, the bill keeps running on the table, and the owner manages
-            tables, staff, promotions and branches from one dashboard.
-          </p>
-          <p>
-            I built it end to end: product, frontend, backend, database and production deployment. It came out
-            of real conversations with business owners in Gujarat. Wrong orders and slow service cost them money
-            every single day, and Setuve is built to fix exactly that.
-          </p>
-          <a class="btn btn-ink" href="https://setuve.in/" target="_blank" rel="noopener noreferrer">Visit setuve.in</a>
-        </div>
-      </div>
-
-      <a class="shot" href="https://setuve.in/" target="_blank" rel="noopener noreferrer">
-        <img src="assets/setuve-home.webp" width="1600" height="825" loading="lazy" decoding="async"
-             alt="The setuve.in home page, showing a guest menu on a phone next to the kitchen order it creates" />
-      </a>
-
-      <h3 class="copies-title">What it does today</h3>
-    </div>
-
-    <div class="copies">
-      <section class="copy copy-guest">
-        <div class="wrap copy-grid">
-          <h4>At the table</h4>
-          <dl>
-            <div><dt>QR &amp; NFC ordering</dt><dd>Guests scan or tap at the table, open the digital menu and order. No app download.</dd></div>
-            <div><dt>Captain flow &amp; KOT</dt><dd>Captains take orders at the table and kitchen order tickets go straight through.</dd></div>
-            <div><dt>Public restaurant page</dt><dd>An SEO-ready page for each restaurant, with a Google review link.</dd></div>
-          </dl>
-        </div>
-      </section>
-      <section class="copy copy-kitchen">
-        <div class="wrap copy-grid">
-          <h4>In the kitchen</h4>
-          <dl>
-            <div><dt>Live kitchen view</dt><dd>The kitchen sees every open order on one live screen.</dd></div>
-            <div><dt>Real-time updates</dt><dd>WebSockets keep guests, captains, kitchen and counter in step.</dd></div>
-          </dl>
-        </div>
-      </section>
-      <section class="copy copy-counter">
-        <div class="wrap copy-grid">
-          <h4>At the counter</h4>
-          <dl>
-            <div><dt>GST billing</dt><dd>Running table bills with GST and tax settings.</dd></div>
-            <div><dt>Offline-first POS</dt><dd>The counter keeps working without internet, with two-way sync to the cloud.</dd></div>
-            <div><dt>Bill &amp; KOT printing</dt><dd>Printer settings for customer bills and kitchen tickets.</dd></div>
-          </dl>
-        </div>
-      </section>
-      <section class="copy copy-owner">
-        <div class="wrap copy-grid">
-          <h4>For the owner</h4>
-          <dl>
-            <div><dt>Menu &amp; dishes</dt><dd>Categories, dishes and photos, managed from the dashboard.</dd></div>
-            <div><dt>Tables &amp; QR codes</dt><dd>Set up tables and manage the QR code for each one.</dd></div>
-            <div><dt>Reports</dt><dd>Sales and order reports.</dd></div>
-            <div><dt>Roles &amp; access</dt><dd>Role-based access for super admin, owner and staff.</dd></div>
-            <div><dt>Subscription plans</dt><dd>Plans and plan limits for each restaurant on the platform.</dd></div>
-          </dl>
-        </div>
-      </section>
-    </div>
-
-    <div class="wrap built">
-      <h3>Built with</h3>
-      <p>Next.js 16, React 19, Express 5, TypeScript, MySQL, Prisma, WebSockets and Zod. It's a commercial product, so the code is private.</p>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="section">
-    <div class="wrap">
-      <h2>More projects</h2>
-      <div class="rows">
-        <article class="row">
-          <div><h3>Core-Strategy</h3><p class="meta">Client project, Cirkle Studio</p></div>
-          <div>
-            <p>Strategic portfolio management SaaS where multiple organizations manage strategy plans, OKRs, goals, portfolios and projects. I worked on it as a full stack developer: Highcharts dashboards, AG-Grid tables with drag-and-drop rows, module-wise permissions, real-time notifications and Slack integrations.</p>
-            <p class="tech">Next.js, Node.js, Highcharts, AG-Grid</p>
-          </div>
-          <a class="go" href="https://core-strategy.us/" target="_blank" rel="noopener noreferrer">core-strategy.us</a>
-        </article>
-        <article class="row">
-          <div><h3>Destino App</h3><p class="meta">Mobile app</p></div>
-          <div>
-            <p>Cross-platform ride-matching app with dynamic route creation, seat reservations and automated driver dispatch, plus live messaging between passengers and drivers.</p>
-            <p class="tech">React Native, Socket.io</p>
-          </div>
-        </article>
-        <article class="row">
-          <div><h3>Praiki Platform</h3><p class="meta">Web platform</p></div>
-          <div>
-            <p>End-to-end talent marketplace with proposal submissions, milestone job bidding and real-time client communication.</p>
-            <p class="tech">MERN stack</p>
-          </div>
-        </article>
-        <article class="row">
-          <div><h3>Zee App Dashboard</h3><p class="meta">Dashboard, Syndell Technologies</p></div>
-          <div>
-            <p>Administration portal that turns complex, multi-dimensional data and usage trends into customizable interactive charts.</p>
-            <p class="tech">D3.js, Chart.js</p>
-          </div>
-        </article>
-        <article class="row">
-          <div><h3>Digital Wedding Invitations</h3><p class="meta">My own product</p></div>
-          <div>
-            <p>Mobile-first digital wedding invitations that I design and sell. Guests open them from a simple link. Couples skip printing costs, guests get maps, schedules and details in one place, and each order is delivered within a day.</p>
-            <p class="tech">React, mobile-first web</p>
-          </div>
-        </article>
-        <article class="row">
-          <div><h3>Stone Stock Pro Server</h3><p class="meta">In progress</p></div>
-          <div>
-            <p>Backend server for stone inventory and stock management. It tracks material, stock movement and records for a business where one wrong entry costs real money.</p>
-            <p class="tech">Node.js, Express</p>
-          </div>
-          <a class="go" href="https://github.com/rahulmakwana-dev/stone-stock-pro-server" target="_blank" rel="noopener noreferrer">View on GitHub</a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience" class="section section-tint">
-    <div class="wrap split">
-      <h2>Experience</h2>
-      <ol class="jobs">
-        <li>
-          <p class="when">Nov 2026 – Present</p>
-          <h3>Founder &amp; Full Stack Developer</h3>
-          <p class="meta">Setuve, my own product</p>
-          <p>After my last job, I started building my own product full-time. Setuve is a multi-tenant platform for restaurants, cafés, hotels and more, covering QR/NFC ordering, captain and kitchen flow, GST billing and an offline-first POS. I designed, built and deployed it end to end, and it's now live in production.</p>
-        </li>
-        <li>
-          <p class="when">Feb 2025 – Oct 2026</p>
-          <h3>MERN Stack Developer</h3>
-          <p class="meta">Cirkle Studio</p>
-          <p>Worked on <a href="https://core-strategy.us/" target="_blank" rel="noopener noreferrer">Core-Strategy</a>, a strategy planning and portfolio management platform for organizations, with AI insights, KPI/OKR tracking and dashboards. Built multi-tenant features end to end in React.js and Node.js, with custom user hierarchies, granular permissions, data-dense dashboards and optimized MySQL queries.</p>
-        </li>
-        <li>
-          <p class="when">Mar 2024 – Jan 2025</p>
-          <h3>MERN Stack Developer</h3>
-          <p class="meta">Infikey Technologies</p>
-          <p>Led full stack development of multi-tenant web and mobile apps with React.js, React Native, Express.js, Node.js and MongoDB. Built WebRTC video calling and Socket.io messaging, a role-based authentication and digital-signature module, and API test strategies in Postman with the QA team.</p>
-        </li>
-        <li>
-          <p class="when">Oct 2022 – Mar 2024</p>
-          <h3>MERN Stack Developer</h3>
-          <p class="meta">Syndell Technologies</p>
-          <p>Started my professional journey here. Built REST APIs and client-facing interfaces for enterprise web products, analytics panels with D3.js and Chart.js, and integrations such as Google Cloud Speech-to-Text. Grew into reviewing code, enforcing strict TypeScript and guiding junior developers.</p>
-        </li>
-        <li>
-          <p class="when">2021</p>
-          <h3>M.Sc Chemistry</h3>
-          <p class="meta">Bhavnagar University</p>
-          <p>Before software. The lab taught me the habit I still use in code: form a hypothesis, test it, and let the result decide, not the assumption.</p>
-        </li>
-      </ol>
+    <div class="hero-stats reveal">
+      <div><strong>4+</strong><span>Years of experience</span></div>
+      <div><strong>3</strong><span>Companies</span></div>
+      <div><strong>1</strong><span>Startup in production</span></div>
+      <div><strong>Bhavnagar</strong><span>Gujarat, India</span></div>
     </div>
   </section>
 
   <!-- ABOUT -->
   <section id="about" class="section">
-    <div class="wrap about">
-      <img src="assets/rahul-makwana.webp" width="460" height="460" loading="lazy" decoding="async" alt="Rahul Makwana" />
-      <div>
-        <h2>From chemistry to code</h2>
-        <p class="big-text">
-          I finished an M.Sc in chemistry in 2021, then switched into software because I wanted to build things
-          people use every day.
+    <h3 class="section-title reveal"><span>01.</span> About Me</h3>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>
+          I started my career in chemistry — M.Sc, 2021 — and switched into software because I wanted to
+          <em>build</em> things people use every day. Four years and three companies later, that instinct
+          is still what drives my work: understand the real problem first, then write the code.
         </p>
         <p>
-          Four years and three companies later, that instinct still drives my work: understand the real problem
-          first, then write the code.
+          These days I spend most of my time on <strong>Setuve</strong>, my own startup. I talk to business
+          owners every week, watch how orders actually move in a busy kitchen, and build for that — not for
+          a demo. It's a multi-tenant SaaS running in production on my own server: QR/NFC table &amp; room
+          ordering, captain flow, live kitchen updates, GST billing, staff roles, reports and an offline-first POS.
         </p>
-        <p>
-          These days I spend most of my time on Setuve. I talk to business owners every week, watch how orders
-          actually move in a busy kitchen, and build for that, not for a demo. It's a multi-tenant SaaS running in
-          production on my own server, from the QR menu on the table to the kitchen screen, the GST bill and an
-          offline-first POS at the counter.
-        </p>
+        <p>Here are the technologies I work with most:</p>
+        <ul class="skills-list">
+          <li>React &amp; Next.js</li>
+          <li>TypeScript &amp; JavaScript</li>
+          <li>Node.js &amp; Express</li>
+          <li>MySQL &amp; Prisma</li>
+          <li>React Native (Expo)</li>
+          <li>REST APIs &amp; Zod</li>
+          <li>Git &amp; GitHub</li>
+          <li>Linux · Caddy · Self-hosting</li>
+        </ul>
+      </div>
+      <div class="about-photo reveal">
+        <img src="https://avatars.githubusercontent.com/u/262847867?v=4" alt="Rahul Makwana" loading="lazy" />
       </div>
     </div>
   </section>
 
-  <!-- SKILLS -->
-  <section id="skills" class="section skills">
-    <div class="wrap split">
-      <h2>Skills</h2>
-      <dl class="skill-rows">
-        <div><dt>Frontend</dt><dd>React.js, Next.js, TypeScript, JavaScript, Redux, Recoil, Tailwind CSS, Material UI, Bootstrap</dd></div>
-        <div><dt>Backend</dt><dd>Node.js, Express.js, REST APIs, Zod, RBAC, multi-tenant SaaS</dd></div>
-        <div><dt>Data</dt><dd>MySQL, Prisma ORM, MongoDB, Supabase</dd></div>
-        <div><dt>Real-time</dt><dd>WebSockets, Socket.io, WebRTC</dd></div>
-        <div><dt>Mobile</dt><dd>React Native (Expo)</dd></div>
-        <div><dt>Charts &amp; grids</dt><dd>AG-Grid, Highcharts, D3.js, Chart.js</dd></div>
-        <div><dt>Tools &amp; hosting</dt><dd>Git, GitHub, Postman, Figma, Linux, Caddy, self-hosting</dd></div>
-      </dl>
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h3 class="section-title reveal"><span>02.</span> Things I've Built</h3>
+
+    <article class="project-featured reveal">
+      <div class="project-body">
+        <p class="project-kicker">Featured Project · My Startup</p>
+        <h4>Setuve — QR Ordering for Restaurants, Cafés, Hotels &amp; More</h4>
+        <div class="project-desc">
+          <p>
+            A customer scans the QR on their table — or a hotel guest scans it in their room — browses the menu
+            and orders. No app download, no waiting for a waiter for every small thing. The order appears in the kitchen instantly, the
+            bill keeps running on the table, and the owner manages tables, staff, promotions and
+            branches from one dashboard.
+          </p>
+          <p>
+            Built end-to-end by me: product, frontend, backend, database and production deployment.
+            Born from real conversations with business owners in Gujarat — wrong orders and slow
+            service cost them money every single day, and Setuve is built to fix exactly that.
+          </p>
+        </div>
+        <ul class="skills-list">
+          <li>Multi-tenant SaaS for many restaurants</li>
+          <li>QR/NFC menu &amp; table ordering</li>
+          <li>Menu, category &amp; dish management</li>
+          <li>Table management with QR codes</li>
+          <li>Captain flow for table-side orders</li>
+          <li>KOT &amp; live kitchen view</li>
+          <li>Real-time updates over WebSockets</li>
+          <li>GST billing</li>
+          <li>Sales &amp; order reports</li>
+          <li>Subscription plans</li>
+          <li>Role-based access: super admin, owner, staff</li>
+          <li>Public restaurant page with SEO &amp; Google review</li>
+          <li>Offline-first POS with two-way sync</li>
+          <li>Bill &amp; KOT printer settings</li>
+          <li>Notifications</li>
+        </ul>
+        <ul class="project-tech">
+          <li>Next.js 16</li><li>React 19</li><li>TypeScript</li><li>Node.js</li><li>Express 5</li><li>REST API</li><li>MySQL</li><li>Prisma</li><li>WebSockets</li><li>Zod</li>
+        </ul>
+        <p class="project-note">Live in production · Private codebase (commercial product)</p>
+      </div>
+    </article>
+
+    <div class="project-grid">       <article class="project-card reveal">         <p class="project-kicker">Client Project · Cirkle Studio</p>         <h4>Core-Strategy</h4>         <p>           Strategy planning &amp; strategic portfolio management software used by organizations to align           projects with goals — AI-driven insights, KPI/OKR tracking and reporting dashboards. I worked           on this platform as a full stack developer at Cirkle Studio.         </p>         <ul class="project-tech"><li>Next.js</li><li>Node.js</li><li>MERN Stack</li></ul>         <a class="card-link" href="https://core-strategy.us/" target="_blank" rel="noreferrer">Visit core-strategy.us →</a>       </article>
+      <article class="project-card reveal">
+        <p class="project-kicker">Product</p>
+        <h4>Digital Wedding Invitations</h4>
+        <p>
+          A small product I design and sell: mobile-first digital wedding invitations that guests open
+          from a simple link. Couples skip printing costs, guests get maps, schedules and details in one
+          place — delivered within a day per order.
+        </p>
+        <ul class="project-tech"><li>React</li><li>Mobile-first Web</li></ul>
+      </article>
+
+      <article class="project-card reveal">
+        <p class="project-kicker">In Progress</p>
+        <h4>Stone Stock Pro Server</h4>
+        <p>
+          Backend server for stone inventory and stock management — tracking material, stock movement
+          and records for a business where one wrong entry costs real money.
+        </p>
+        <ul class="project-tech"><li>Node.js</li><li>Express</li></ul>
+        <a class="card-link" href="https://github.com/rahulmakwana-dev/stone-stock-pro-server" target="_blank" rel="noreferrer">View on GitHub →</a>
+      </article>
+
+      <article class="project-card reveal">
+        <p class="project-kicker">This Site</p>
+        <h4>My Portfolio</h4>
+        <p>
+          The page you're reading — designed and built by me, hosted on GitHub Pages. Simple, fast,
+          and honest: everything here is work I actually did.
+        </p>
+        <ul class="project-tech"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        <a class="card-link" href="https://github.com/rahulmakwana-dev" target="_blank" rel="noreferrer">More on GitHub →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <h3 class="section-title reveal"><span>03.</span> Where I've Worked</h3>
+    <div class="timeline">       <div class="job reveal">         <div class="job-when">Nov 2026 — Present</div>         <div>           <h4>Founder & Full Stack Developer · Setuve (my own product)</h4>           <p>After my last job, I started building my own product full-time. Setuve is a multi-tenant SaaS for restaurants, cafés, hotels & more, covering QR/NFC ordering, captain and kitchen flow, GST billing and an offline-first POS — designed, built and deployed end-to-end by me, and now live in production.</p>         </div>       </div>
+      <div class="job reveal">
+        <div class="job-when">Feb 2025 — Oct 2026</div>
+        <div>
+          <h4>Full Stack Developer · Cirkle Studio</h4>
+          <p>Worked on <a href="https://core-strategy.us/" target="_blank" rel="noreferrer">Core-Strategy</a> — a strategy planning &amp; portfolio management platform for organizations, with AI insights, KPI/OKR tracking and dashboards. Built features end-to-end with the MERN stack, from database schema to the screen the customer sees.</p>
+        </div>
+      </div>
+      <div class="job reveal">
+        <div class="job-when">Mar 2024 — Jan 2025</div>
+        <div>
+          <h4>Full Stack Developer · Infikey Technologies</h4>
+          <p>Built and maintained full stack applications with React, Node.js and Express, working closely with clients on real business requirements.</p>
+        </div>
+      </div>
+      <div class="job reveal">
+        <div class="job-when">Oct 2022 — Mar 2024</div>
+        <div>
+          <h4>Full Stack Developer · Syndell Technologies</h4>
+          <p>Started my professional journey here — learned how real products are shipped, reviewed and maintained, and grew from single features to owning whole modules.</p>
+        </div>
+      </div>
+      <div class="job reveal">
+        <div class="job-when">2021</div>
+        <div>
+          <h4>M.Sc Chemistry · Bhavnagar University</h4>
+          <p>Before software. The lab taught me the habit I still use in code: form a hypothesis, test it, and let the result — not the assumption — decide.</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="contact">
-    <div class="wrap">
-      <h2>Need a web product built properly?</h2>
-      <p class="lead">
-        I connect best with founders and business owners. Whether it's a project, a question about hospitality
-        and SaaS, or just a hello, my inbox is open.
-      </p>
-      <a class="mail" href="mailto:mailtorahul.makwana@gmail.com">mailtorahul.makwana<wbr>@gmail.com</a>
-      <div class="actions">
-        <a class="btn btn-main" href="mailto:mailtorahul.makwana@gmail.com">Send an email</a>
-        <button class="btn btn-line" id="copyBtn" type="button" data-email="mailtorahul.makwana@gmail.com" aria-live="polite" hidden>Copy address</button>
-      </div>
-    </div>
+  <section id="contact" class="section contact">
+    <p class="contact-kicker reveal">04. What's Next</p>
+    <h3 class="reveal">Get In Touch</h3>
+    <p class="reveal">
+      I'm building Setuve and I connect best with founders and business owners who need a web product
+      built properly. Whether it's a project, a question about hospitality &amp; SaaS, or just a hello —
+      my inbox is open.
+    </p>
+    <a class="btn reveal" href="mailto:mailtorahul.makwana@gmail.com">Say Hello</a>
+    <p class="contact-alt reveal">mailtorahul.makwana@gmail.com · Bhavnagar, Gujarat, India</p>
   </section>
 
 </main>
 
 <footer>
-  <div class="wrap foot">
-    <p>Rahul Makwana, Bhavnagar, Gujarat, India</p>
-    <p class="foot-links">
-      <a href="https://github.com/rahulmakwana-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://x.com/_rahulmak_" target="_blank" rel="noopener noreferrer">X</a>
-      <a href="mailto:mailtorahul.makwana@gmail.com">Email</a>
-    </p>
-    <p>This site is plain HTML, CSS and JavaScript, hosted on GitHub Pages.</p>
-  </div>
+  <p>Designed &amp; built by Rahul Makwana</p>
+  <p class="footer-links">
+    <a href="https://github.com/rahulmakwana-dev" target="_blank" rel="noreferrer">GitHub</a> ·
+    <a href="https://x.com/_rahulmak_" target="_blank" rel="noreferrer">X</a> ·
+    <a href="mailto:mailtorahul.makwana@gmail.com">Email</a>
+  </p>
 </footer>
 
-<script src="script.js" defer></script>
+<script src="script.js"></script>
 </body>
 </html>
